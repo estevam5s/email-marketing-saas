@@ -3,6 +3,7 @@
 import './globals.css';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 
+import ChatwootLoader from "./ChatwootLoader";
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
@@ -86,6 +87,7 @@ export default function RootLayout({
       </head>
       <body className={`${inter.className} antialiased bg-[#050505] text-white overflow-x-hidden`}>
         {children}
+              <ChatwootLoader />
       </body>
     </html>
   );
